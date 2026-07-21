@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вектор — учебный центр</title>
+<meta name="description" content="Учебный центр «Вектор»: курсы программирования, дизайна, аналитики и маркетинга для смены профессии и роста в карьере.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header blueprint-bg">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M3 20 L12 4 L21 20" stroke="currentColor" stroke-width="1.6"/><path d="M12 4 L12 20" stroke="#F2BE4E" stroke-width="1.6"/></svg>
+      ВЕКТОР<span>.</span>
+    </a>
+    <nav class="nav-desktop">
+      <a href="index.html">Главная</a>
+      <a href="courses.html">Курсы</a>
+      <a href="about.html">О центре</a>
+      <a href="teachers.html">Преподаватели</a>
+      <a href="contact.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn-primary">Записаться</a>
+      <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav">
+    <a href="index.html">Главная</a>
+    <a href="courses.html">Курсы</a>
+    <a href="about.html">О центре</a>
+    <a href="teachers.html">Преподаватели</a>
+    <a href="contact.html">Контакты</a>
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn-primary btn-block">Записаться</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero blueprint-bg">
+  <div class="container">
+    <div class="hero-text">
+      <span class="eyebrow">Учебный центр «Вектор»</span>
+      <h1>Чертим ваш<br><em>профессиональный путь</em></h1>
+      <p class="lede">Помогаем взрослым людям сменить профессию или прокачать навыки: понятная программа, практика на реальных проектах и куратор на связи от старта до трудоустройства.</p>
+      <div class="hero-actions">
+        <a href="courses.html" class="btn btn-primary">Смотреть курсы</a>
+        <a href="contact.html" class="btn btn-ghost">Бесплатная консультация</a>
+      </div>
+    </div>
+
+    <div class="hero-diagram" aria-hidden="true">
+      <svg viewBox="0 0 460 380">
+        <path class="hd-path" d="M30 340 C 90 300, 70 230, 130 210 S 220 150, 230 120 S 320 70, 400 40" />
+        <g class="hd-tick"><line x1="10" y1="340" x2="30" y2="340"/><line x1="400" y1="20" x2="400" y2="40"/></g>
+
+        <g class="hd-node n0"><circle cx="30" cy="340" r="7"/><text x="42" y="345">СТАРТ</text></g>
+        <g class="hd-node n1"><circle cx="130" cy="210" r="6"/><text x="142" y="214">Основы</text></g>
+        <g class="hd-node n2"><circle cx="230" cy="120" r="6"/><text x="242" y="124">Практика</text></g>
+        <g class="hd-node n3"><circle cx="320" cy="70" r="6"/><text x="332" y="74">Проект</text></g>
+        <g class="hd-node n4"><circle cx="400" cy="40" r="7"/><text x="335" y="24" class="hd-labelend">ПРОФЕССИЯ</text></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="stats-strip blueprint-bg">
+  <div class="container">
+    <div class="stat"><div class="stat-num" data-count="500" data-suffix="+">0</div><div class="stat-label">выпускников центра</div></div>
+    <div class="stat"><div class="stat-num" data-count="87" data-suffix="%">0</div><div class="stat-label">трудоустроены за 3 месяца после выпуска</div></div>
+    <div class="stat"><div class="stat-num" data-count="12">0</div><div class="stat-label">направлений обучения</div></div>
+    <div class="stat"><div class="stat-num" data-count="4.9">0</div><div class="stat-label">средняя оценка курсов студентами</div></div>
+  </div>
+</div>
+
+<!-- ===================== КУРСЫ ===================== -->
+<section class="on-paper">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Каталог программ</span>
+      <h2>Пять направлений, чтобы сменить профессию</h2>
+      <p>Каждая программа собрана вместе с практикующими специалистами и работодателями — учим тому, что реально нужно на работе.</p>
+    </div>
+    <div class="grid-cards reveal-stagger">
+      <div class="bp-card">
+        <span class="code">ЧЗ-01</span>
+        <h3>Python-разработчик</h3>
+        <p>С нуля до junior-разработчика: синтаксис, базы данных, Django, работа с API.</p>
+        <div class="meta"><span>⏱ 9 месяцев</span><span>◎ с нуля</span></div>
+        <div class="cta-row"><a href="courses.html">Подробнее →</a></div>
+      </div>
+      <div class="bp-card">
+        <span class="code">ЧЗ-02</span>
+        <h3>Frontend-разработка</h3>
+        <p>HTML, CSS, JavaScript, React — собираете 6 проектов в портфолио за время обучения.</p>
+        <div class="meta"><span>⏱ 7 месяцев</span><span>◎ с нуля</span></div>
+        <div class="cta-row"><a href="courses.html">Подробнее →</a></div>
+      </div>
+      <div class="bp-card">
+        <span class="code">ЧЗ-03</span>
+        <h3>UX/UI-дизайнер</h3>
+        <p>Исследование пользователей, прототипирование, Figma, дизайн-системы.</p>
+        <div class="meta"><span>⏱ 6 месяцев</span><span>◎ с нуля</span></div>
+        <div class="cta-row"><a href="courses.html">Подробнее →</a></div>
+      </div>
+      <div class="bp-card">
+        <span class="code">ЧЗ-04</span>
+        <h3>Аналитик данных</h3>
+        <p>SQL, Python для анализа, визуализация данных, A/B-тесты, дашборды.</p>
+        <div class="meta"><span>⏱ 8 месяцев</span><span>◎ базовая математика</span></div>
+        <div class="cta-row"><a href="courses.html">Подробнее →</a></div>
+      </div>
+      <div class="bp-card">
+        <span class="code">ЧЗ-05</span>
+        <h3>Digital-маркетолог</h3>
+        <p>Таргет, контекст, SMM, аналитика рекламных кампаний и работа с бюджетом.</p>
+        <div class="meta"><span>⏱ 5 месяцев</span><span>◎ с нуля</span></div>
+        <div class="cta-row"><a href="courses.html">Подробнее →</a></div>
+      </div>
+      <div class="bp-card" style="display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background:var(--paper-dim);">
+        <span class="code">ЧЗ-06 … ЧЗ-12</span>
+        <h3>И ещё 7 направлений</h3>
+        <p>QA-инженерия, продакт-менеджмент, английский для IT и другие программы.</p>
+        <div class="cta-row"><a href="courses.html">Весь каталог →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ПОЧЕМУ МЫ ===================== -->
+<section class="blueprint-bg">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Почему «Вектор»</span>
+      <h2>Учим так, как устроена реальная работа</h2>
+    </div>
+    <div class="feature-list reveal-stagger">
+      <div class="feature">
+        <span class="fnum">01</span>
+        <div><h4>Программы с работодателями</h4><p>Каждый курс раз в полгода пересобирается вместе с партнёрами — компаниями, которые нанимают выпускников.</p></div>
+      </div>
+      <div class="feature">
+        <span class="fnum">02</span>
+        <div><h4>Куратор на связи каждый день</h4><p>Разбор домашних заданий — не позже, чем за 24 часа. Личные созвоны при затруднениях.</p></div>
+      </div>
+      <div class="feature">
+        <span class="fnum">03</span>
+        <div><h4>Диплом = проект в портфолио</h4><p>Финальная работа выполняется по брифу реальной компании и попадает в резюме.</p></div>
+      </div>
+      <div class="feature">
+        <span class="fnum">04</span>
+        <div><h4>Помощь в трудоустройстве</h4><p>Резюме, тренировочные собеседования, база вакансий от 140 компаний-партнёров.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ПРЕПОДАВАТЕЛИ (превью) ===================== -->
+<section class="on-paper">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Преподаватели</span>
+      <h2>Учат практики, а не теоретики</h2>
+    </div>
+    <div class="teacher-grid reveal-stagger">
+      <div class="teacher-card">
+        <div class="teacher-photo"><span class="mono">ИМ</span></div>
+        <div class="teacher-body"><h4>Игорь Максимов</h4><div class="teacher-role">Python-разработка</div><p>8 лет в разработке, экс-Яндекс.</p></div>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-photo"><span class="mono">АС</span></div>
+        <div class="teacher-body"><h4>Анна Соколова</h4><div class="teacher-role">UX/UI-дизайн</div><p>Дизайн-директор, 10 лет в профессии.</p></div>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-photo"><span class="mono">ДВ</span></div>
+        <div class="teacher-body"><h4>Дмитрий Волков</h4><div class="teacher-role">Аналитика данных</div><p>Продуктовый аналитик в финтех-компании.</p></div>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-photo"><span class="mono">МК</span></div>
+        <div class="teacher-body"><h4>Марина Ким</h4><div class="teacher-role">Digital-маркетинг</div><p>Руководитель отдела перформанс-маркетинга.</p></div>
+      </div>
+    </div>
+    <div class="section-foot reveal"><a href="teachers.html" class="btn btn-ghost">Все преподаватели</a></div>
+  </div>
+</section>
+
+<!-- ===================== CTA ===================== -->
+<section class="cta-banner blueprint-bg">
+  <div class="container">
+    <div>
+      <h2>Не знаете, какое направление выбрать?</h2>
+      <p>Запишитесь на бесплатную консультацию с куратором — поможем подобрать курс под ваши цели, уровень и расписание.</p>
+    </div>
+    <a href="contact.html" class="btn btn-primary">Записаться на консультацию</a>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer blueprint-bg">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 20 L12 4 L21 20" stroke="currentColor" stroke-width="1.6"/><path d="M12 4 L12 20" stroke="#F2BE4E" stroke-width="1.6"/></svg>
+          ВЕКТОР<span>.</span>
+        </a>
+        <p>Учебный центр для тех, кто хочет двигаться в новом профессиональном направлении. С 2018 года.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Разделы</h5>
+        <a href="courses.html">Курсы</a>
+        <a href="about.html">О центре</a>
+        <a href="teachers.html">Преподаватели</a>
+      </div>
+      <div class="footer-col">
+        <h5>Контакты</h5>
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <a href="mailto:info@vector-center.ru">info@vector-center.ru</a>
+        <a href="contact.html">г. Москва, ул. Тверская, 12</a>
+      </div>
+      <div class="footer-col">
+        <h5>Соцсети</h5>
+        <a href="#">Telegram</a>
+        <a href="#">ВКонтакте</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Учебный центр «Вектор»</span>
+      <span>ЧЗ-000 — макет сайта</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
